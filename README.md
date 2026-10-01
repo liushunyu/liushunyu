@@ -1,6 +1,6 @@
 **Hi there!** 👋 **My name is Shunyu Liu (刘顺宇).** ✨
 
-- 🥳 My research interests include **multi-agent learning**, **reinforcement learning** and **large language models**. Applications of my work include **autonomous power system control**, as well as applications in other decision-making domains. The long-term goal of my research is to develop efficient, generalized, and practical agents. In tandem with this, my research strives to facilitate intelligent interaction among multiple agents, empowering them to tackle complex decision-making challenges in both the virtual and real worlds. 
+- 🥳 My research interests include **agentic intelligence** and **reinforcement learning**. Applications of my work include **embodied AI** and **power systems**, as well as applications in other open-world decision-making domains. The long-term goal of my research is to develop efficient, generalized, and practical agents. In tandem with this, my research strives to facilitate intelligent interaction among multiple agents, empowering them to tackle complex decision-making challenges in both the virtual and real worlds.
 
 
 ***Please feel free to contact me via email (shunyu.liu.cs@gmail.com) if you are interested in my research :)***
