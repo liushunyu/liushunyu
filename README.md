@@ -1,8 +1,5 @@
 **Hi there!** 👋 **My name is Shunyu Liu (刘顺宇).** ✨
 
-- 🥳 My research interests include **agentic intelligence** and **reinforcement learning**.
-
-
 ***Please feel free to contact me via email (shunyu.liu.cs@gmail.com) if you are interested in my research :)***
 
 
